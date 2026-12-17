@@ -1,0 +1,9 @@
+{
+  "manifest_version": 2,
+  "name": "ConProx",
+  "version": "1.1",
+  "description": "Console proxy: runs JS in a tab when ConProx.py asks over a local WebSocket.",
+  "browser_specific_settings": { "gecko": { "id": "ConProx@local" } },
+  "permissions": ["tabs", "scripting", "<all_urls>"],
+  "background": { "scripts": ["background.js"] }
+}
